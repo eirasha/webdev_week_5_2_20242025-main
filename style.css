@@ -1,0 +1,125 @@
+/* Global styling */
+body {
+  background-color: #fce8f3;
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+
+
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background: linear-gradient(135deg, #f8e7f6, #f7d8eb, #fff);
+  background-attachment: fixed;
+
+
+}
+
+/* Header */
+header {
+  text-align: center;
+  background-color: #ea6ab3;
+  color: white;
+  padding: 20px 10px;
+}
+
+/* Navigation */
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main content */
+main {
+  padding: 20px;
+}
+
+/* Table styling */
+table {
+  width: 80%;
+  margin: 20px auto;
+  border-collapse: collapse;
+  background-color: #cba8c2;
+  border-radius: 10px;
+}
+
+th, td {
+  border: 1px solid #431f3d;
+  padding: 10px;
+  vertical-align: top;
+}
+
+th {
+  background-color: #ea6ab3;
+  text-align: left;
+}
+
+img {
+  border-radius: 10px;
+  max-width: 150px;
+}
+
+/* Hobby cards */
+.hobby-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+  text-align: center;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Gallery */
+.gallery {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 250px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/* Footer */
+footer {
+  background-color: #ea6ab3;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  margin-top: 30px;
+}

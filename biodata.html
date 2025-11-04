@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Biodata 🌸</title>
+
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <style>
+        
+        body {
+            background: linear-gradient(135deg, #ffe6ef, #fff5f8, #fff);
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Navigation bar */
+        nav {
+            background-color: #f7a6c5;
+            text-align: center;
+            padding: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* 💖 Biodata card */
+        .biodata-card {
+            background-color: white;
+            width: 80%;
+            max-width: 900px;
+            margin: 40px auto;
+            border-radius: 20px;
+            box-shadow: 0 4px 20px rgba(247, 168, 198, 0.4);
+            padding: 40px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-photo img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #fcd4e4;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+            object-fit: cover;
+        }
+
+        .info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .info h2 {
+            color: #f48fb1;
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+
+        .info p {
+            margin: 6px 0;
+            font-size: 1em;
+        }
+
+        .info p strong {
+            color: #b74d8c;
+        }
+
+        /* 🌸 Fun facts section */
+        .fun-facts {
+            background-color: #fffafc;
+            border: 2px dashed #f7a8c6;
+            border-radius: 15px;
+            padding: 20px;
+            width: 70%;
+            margin: 30px auto;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.05);
+        }
+
+        .fun-facts h3 {
+            color: #f48fb1;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .fun-facts ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .fun-facts ul li {
+            margin: 8px 0;
+            padding-left: 10px;
+        }
+
+        .fun-facts ul li::before {
+            content: "🌸 ";
+        }
+
+        /* ✨ Extra polish */
+        footer {
+            text-align: center;
+            color: #777;
+            margin: 20px 0;
+            font-size: 0.9em;
+        }
+
+        /* 🪄 Hover effect */
+        .biodata-card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(247,168,198,0.5);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- 🌸 Navigation -->
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="biodata.html">Biodata</a> |
+        <a href="hobbies.html">Hobbies</a> |
+        <a href="campuslife.html">Campus Life</a>
+    </nav>
+
+    <!-- 💕 Biodata Section -->
+    <section class="biodata-card">
+        <div class="profile-photo">
+            <img src="undefined (2).jpeg" alt="Eira's Photo">
+        </div>
+
+        <div class="info">
+            <h2>🌷 Eira 🌷</h2>
+            <p><i class="fa-solid fa-cake-candles"></i> <strong>Date of Birth:</strong> 27 February 2004</p>
+            <p><i class="fa-solid fa-mosque"></i> <strong>Religion:</strong> Islam</p>
+            <p><i class="fa-solid fa-people-group"></i> <strong>Race:</strong> Malay</p>
+            <p><i class="fa-solid fa-location-dot"></i> <strong>Address:</strong> 65B, Lorong Gemilang, Parit Jelutong, Batu Pahat, Johor</p>
+            <p><i class="fa-solid fa-phone"></i> <strong>Mobile:</strong> 014-9118812</p>
+            <p><i class="fa-brands fa-instagram"></i> <strong>Instagram:</strong> 
+                <a href="https://instagram.com/sheeme.y" target="_blank">@sheeme.y</a></p>
+            <p><i class="fa-solid fa-globe"></i> <strong>Website:</strong> 
+                <a href="https://eirasha.github.io" target="_blank">eirasha.github.io</a></p>
+            <p><i class="fa-solid fa-laptop-code"></i> <strong>Course:</strong> Degree in Computer Science, Universiti Tun Hussein Onn Malaysia</p>
+        </div>
+    </section>
+
+    <!-- 🎀 Programming Skills -->
+    <section class="fun-facts">
+        <h3>🧁 My Skills & Hobbies</h3>
+        <ul>
+            <li>HTML & CSS 🖌️</li>
+            <li>C++ 💻</li>
+            <li>Python 🐍</li>
+            <li>Reading 📚</li>
+            <li>Gaming 🎮</li>
+            <li>Baking 🍰</li>
+        </ul>
+    </section>
+
+    <!-- 🌸 Wishlist -->
+    <section class="fun-facts">
+        <h3>💫 My 2025 Wishlist</h3>
+        <ul>
+            <li>Become rich 💸</li>
+            <li>Improve coding skills 💻</li>
+            <li>Have a cute cat 🐱</li>
+        </ul>
+    </section>
+
+    <footer>© 2025 Eira | Made with 💖 in UTHM</footer>
+
+</body>
+</html>
